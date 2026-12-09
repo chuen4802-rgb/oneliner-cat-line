@@ -1,8 +1,8 @@
 # oneliner-cat-line
 
-[![make.fun](https://make.fun/badge/built-for-make-fun.svg)](https://make.fun/competitions/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![make.fun competition](https://make.fun/badge/competition-u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/competitions/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![oneliner-cat-line](https://make.fun/badge/oneliner-cat-line.svg)](https://github.com/chuen4802-rgb/oneliner-cat-line)
+[![make.fun · u-jackxyz72-describe-your-cat-in-one-line-96d0b02e](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/chuen4802-rgb/oneliner-cat-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/chuen4802-rgb/oneliner-cat-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
 
 An entry for the make.fun competition
 [u-jackxyz72-describe-your-cat-in-one-line-96d0b02e](https://make.fun/competitions/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e):
